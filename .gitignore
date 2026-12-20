@@ -1,0 +1,10 @@
+# Arduino / PlatformIO build output
+build/
+.pio/
+*.bin
+*.elf
+*.hex
+
+# Editor and OS files
+.vscode/
+.DS_Store
